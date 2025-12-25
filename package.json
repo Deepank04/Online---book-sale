@@ -1,0 +1,12 @@
+{
+  "name": "project_mern_memories-part_1_and_2",
+  "version": "1.0.0",
+  "description": "![Memories](https://i.ibb.co/Z8Y0CJv/Screenshot-2020-10-30-at-11-10-04.png)",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
